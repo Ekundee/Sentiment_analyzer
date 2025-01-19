@@ -1,0 +1,4 @@
+,model,upper,mean,lower,error
+0,SVM,87.45,86.97,86.49,0.96
+1,Random Forest,84.09,83.57,83.06,1.03
+2,Naive Bayes,80.59,80.03,79.46,1.13
